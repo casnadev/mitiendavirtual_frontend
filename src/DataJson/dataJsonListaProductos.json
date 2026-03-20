@@ -1,0 +1,54 @@
+[
+  {
+    "idproducto": 1,
+    "nombre": "CASACA VARILITE",
+    "descripcion": "Cuando cae la temperatura, esta casaca ofrece abrigo ligero y plegable contra el frío.",
+    "precio": 379,
+    "imagen": "/imagenes/1.png",
+    "idcategoria": 4,
+    "activo": true,
+    "destacado": true
+  },
+  {
+    "idproducto": 2,
+    "nombre": "POLO DOODLE BADGE",
+    "descripcion": "Con este polo adidas, recordarás los días en que cubrías tus cuadernos con dibujos.",
+    "precio": 89,
+    "imagen": "/imagenes/2.png",
+    "idcategoria": 3,
+    "activo": true,
+    "destacado": false
+  },
+  {
+    "idproducto": 3,
+    "nombre": "POLERA BELLISTA",
+    "descripcion": "Deja que tu ropa hable por ti. Esta polera actualiza el legado deportivo de adidas.",
+    "precio": 249,
+    "imagen": "/imagenes/3.png",
+    "idcategoria": 3,
+    "activo": true,
+    "destacado": true
+  },
+
+  
+  {
+    "idproducto": 4,
+    "nombre": "POLO NIÑA ORIGINALS",
+    "descripcion": "Prepárate para el verano con este polo lleno de estilo.",
+    "precio": 79,
+    "imagen": "/imagenes/5.png",
+    "idcategoria": 3,
+    "activo": false,
+    "destacado": false
+  },
+  {
+    "idproducto": 5,
+    "nombre": "CASACA URBANA",
+    "descripcion": "Casaca moderna ideal para uso diario.",
+    "precio": 199,
+    "imagen": "/imagenes/4.png",
+    "idcategoria": 4,
+    "activo": false,
+    "destacado": true
+  }
+]

@@ -1,0 +1,8 @@
+[
+  { "idcategoria": 1, "nombre": "DESTACADOS" },
+  { "idcategoria": 2, "nombre": "ZAPATILLAS" },
+  { "idcategoria": 3, "nombre": "POLOS" },
+  { "idcategoria": 4, "nombre": "CASACAS" },
+  { "idcategoria": 5, "nombre": "BUZOS" },
+  { "idcategoria": 6, "nombre": "ACCESORIOS" }
+]
